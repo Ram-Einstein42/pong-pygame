@@ -9,4 +9,4 @@ class ScoreBoard:
         player1_surf = self.font.render(str(self.player1_score), True, 'white')
         player2_surf = self.font.render(str(self.player2_score), True, 'white')
         screen.blit(player1_surf, (400, 0))
-        screen.blit(player1_surf, (600, 0))
+        screen.blit(player2_surf, (600, 0))
